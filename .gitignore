@@ -1,0 +1,51 @@
+# Rust
+target/
+Cargo.lock
+*.rs.bk
+**/*.rs.bk
+
+# Tauri
+**/src-tauri/target/
+**/src-tauri/gen/schemas/
+**/src-tauri/Cargo.lock
+
+# Node (for examples)
+node_modules/
+dist/
+dist-ssr/
+*.local
+.pnpm-store/
+.yarn/
+pnpm-lock.yaml
+yarn.lock
+package-lock.json
+
+# IDE
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# OS
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+logs/
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Build outputs
+out/
+build/
+
+# Claude Code state
+.claude/state/
